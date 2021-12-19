@@ -1,3 +1,13 @@
+(DE)
+Willkommen zum Wiki der Mod "*Business administration & National economy*" (auch: BaNe) für den Farming Simulator 2022
+
+Ich werde mein Bestes versuchen das Wiki mit allen Informationen zur Installation, vielleicht zum Debuggen und Erhalten eurer Mod zu füllen.
+Scheut nicht davor zurück Fragen zu stellen, die ich bei häufigerem Auftreten in einer FAQ unterbringen kann.
+
+Bis dann,
+[kwa:m] aka Amon aka Florian
+----------------------------
+(EN)
 Welcome to the Wiki for the Farming Simulator 22 modification "*Business administration & National economy*" (or: BaNe)
 
 I'll try my best to fill this Wiki with all information needed to install, to maybe debug and maintain your mod.
