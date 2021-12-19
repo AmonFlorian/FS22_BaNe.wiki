@@ -33,7 +33,7 @@ Repeat the process above and see if there are problems.
 # Contact me on Discord
 Still can't open the menu with LSHIFT + O? Well. You should get in touch with me.
 Maybe on Discord (check [Vertex Dezign](https://vertexdezign.net/) 's Community Discord).  I'll hang out there from time to time as the people are really nice and helpful.
-##Just add me on Discord:
+## Just add me on Discord:
 friend's name is: **kwaam#7342**
 
 # Addendum: Enable developer console
@@ -46,6 +46,7 @@ A hint: Documents -> My Games -> FarmingSimulator2022
 4. change <controls>false</controls> to <controls>**true**</controls>
 5. Save the file!
 
-
+Control the console with the tilde (~) - key.
+1st press opens , 2nd press activates and 3rd press closes the console.
 
 
