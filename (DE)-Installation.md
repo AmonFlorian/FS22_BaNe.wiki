@@ -13,7 +13,7 @@ Dafür navigiert ihr mithilfe einer der folgenden Möglichkeiten dorthin:
 3. Benutzt euren präferierten Dateibrowser und folgt dem Pfad X:\Benutzer\EUER_BENUTZERNAME\Dokumente\My Games\FarmingSimulator2022\mods\
 In diesem Ordner wird die Zip-Datei abgelegt.
 
-#3. Startet/Ladet ein Spiel und wählt "BaNe" als aktivierten Mod aus
+# 3. Startet/Ladet ein Spiel und wählt "BaNe" als aktivierten Mod aus
 Solltet ihr den Mod "BaNe" in der heruntergeladenen Version nicht sehen können oder das Ingame-Menü nicht funktionieren, bitte weiterlesen.
 
 # Mögliche Probleme
